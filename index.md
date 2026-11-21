@@ -20,9 +20,9 @@ Fit Companion est un carnet d'entraînement pour la musculation et la course à 
 
 ### Assistance
 
-Une question, un bug, une demande de suppression de données : écris à **CONTACT_EMAIL**.
+Une question, un bug, une demande de suppression de données : écris à **madwaks.pro@gmail.com**.
 
-[Politique de confidentialité](privacy)
+[Politique de confidentialité](privacy) · [Conditions d’utilisation](terms)
 
 ## English
 
@@ -38,6 +38,6 @@ Fit Companion is a training log for strength training and running, on iPhone and
 
 ### Support
 
-Questions, bugs, data deletion requests: write to **CONTACT_EMAIL**.
+Questions, bugs, data deletion requests: write to **madwaks.pro@gmail.com**.
 
-[Privacy policy](privacy)
+[Privacy policy](privacy) · [Terms of service](terms)

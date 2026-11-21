@@ -8,7 +8,7 @@ title: Politique de confidentialité / Privacy policy
 
 Dernière mise à jour : 21 novembre 2026
 
-Fit Companion (« l'app ») est éditée par **PUBLISHER_NAME** (« nous »). Cette page explique quelles données l'app traite, pourquoi, et comment les supprimer.
+Fit Companion (« l'app ») est éditée par **Madwaks** (« nous »). Cette page explique quelles données l'app traite, pourquoi, et comment les supprimer.
 
 ## Données traitées
 
@@ -32,11 +32,11 @@ Uniquement pour faire fonctionner l'app : t'identifier, sauvegarder et synchroni
 
 Les données sont conservées tant que ton compte existe. Tu peux **supprimer ton compte depuis l'app** : Réglages › Compte › Supprimer mon compte. Cette action efface définitivement ton compte et toutes tes données d’entraînement, sur le serveur et sur ce téléphone.
 
-Tu peux aussi demander la suppression par e-mail à **CONTACT_EMAIL**.
+Tu peux aussi demander la suppression par e-mail à **madwaks.pro@gmail.com**.
 
 ## Tes droits
 
-Conformément au RGPD, tu peux demander l'accès à tes données, leur rectification, leur suppression ou leur portabilité, et t'opposer à leur traitement, en écrivant à **CONTACT_EMAIL**. Tu peux aussi saisir la CNIL (cnil.fr).
+Conformément au RGPD, tu peux demander l'accès à tes données, leur rectification, leur suppression ou leur portabilité, et t'opposer à leur traitement, en écrivant à **madwaks.pro@gmail.com**. Tu peux aussi saisir la CNIL (cnil.fr).
 
 ## Enfants
 
@@ -48,7 +48,7 @@ Toute modification de cette politique sera publiée sur cette page avec sa date 
 
 ## Contact
 
-**CONTACT_EMAIL**
+**madwaks.pro@gmail.com**
 
 ---
 
@@ -56,7 +56,7 @@ Toute modification de cette politique sera publiée sur cette page avec sa date 
 
 Last updated: November 21, 2026
 
-Fit Companion ("the app") is published by **PUBLISHER_NAME** ("we"). This page explains what data the app processes, why, and how to delete it.
+Fit Companion ("the app") is published by **Madwaks** ("we"). This page explains what data the app processes, why, and how to delete it.
 
 ## Data we process
 
@@ -80,11 +80,11 @@ Only to run the app: identify you, back up and sync your training. Data is never
 
 Data is kept for as long as your account exists. You can **delete your account in the app**: Settings › Account › Delete my account. This permanently erases your account and all your training data, on the server and on this phone.
 
-You can also request deletion by email at **CONTACT_EMAIL**.
+You can also request deletion by email at **madwaks.pro@gmail.com**.
 
 ## Your rights
 
-Under the GDPR, you can request access to, correction, deletion or portability of your data, and object to its processing, by writing to **CONTACT_EMAIL**. You can also lodge a complaint with your data protection authority.
+Under the GDPR, you can request access to, correction, deletion or portability of your data, and object to its processing, by writing to **madwaks.pro@gmail.com**. You can also lodge a complaint with your data protection authority.
 
 ## Children
 
@@ -96,4 +96,4 @@ Any change to this policy will be posted on this page with its update date.
 
 ## Contact
 
-**CONTACT_EMAIL**
+**madwaks.pro@gmail.com**
