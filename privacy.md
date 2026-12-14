@@ -6,94 +6,130 @@ title: Politique de confidentialité / Privacy policy
 
 [Français](#politique-de-confidentialité) · [English](#privacy-policy)
 
-Dernière mise à jour : 21 novembre 2026
+Version 2026-12-20 · Dernière mise à jour : 20 décembre 2026
 
-Fit Companion (« l'app ») est éditée par **Madwaks** (« nous »). Cette page explique quelles données l'app traite, pourquoi, et comment les supprimer.
+Fit Companion (« l'app ») est un carnet d'entraînement pour la musculation et la course à pied, avec un coach d'entraînement généré par intelligence artificielle. Ce n'est pas un dispositif médical. Cette page explique quelles données l'app traite, pourquoi, avec qui, et comment exercer tes droits.
 
-## Données traitées
+## Responsable de traitement
 
-**Données de compte.** La connexion se fait par Sign in with Apple ou Google. Nous recevons un identifiant de compte et l'adresse e-mail fournie par Apple ou Google (avec Sign in with Apple, il peut s'agir d'une adresse relais masquée). Nous ne recevons jamais ton mot de passe.
+Morgan Courivaud (Madwaks), personne physique, éditeur de l'app. Contact : **madwaks.pro@gmail.com**.
 
-**Données d'entraînement.** Les séances, exercices, séries, charges, répétitions, sorties de course, historique de VMA, mensurations, programmes et réglages que tu saisis.
+## Données traitées et pourquoi
 
-**Données techniques de synchronisation.** Un identifiant d'appareil propre à l'app, pour éviter que deux appareils écrivent en même temps sur le même compte, et la version de l'app.
+**Compte.** La connexion se fait par Sign in with Apple ou Google. Nous recevons un identifiant de compte et l'adresse e-mail fournie par Apple ou Google (avec Sign in with Apple, il peut s'agir d'une adresse relais masquée). Nous ne recevons jamais ton mot de passe. *Base légale : exécution du service.*
 
-Nous ne collectons **pas** de localisation, de contacts, de données publicitaires ni de statistiques d'usage. L'app ne contient ni publicité, ni outil d'analyse, ni traceur tiers. L'app ne lit pas les données Apple Santé ni Google Health Connect.
+**Entraînement.** Les séances, exercices, séries, charges, répétitions, sorties de course, historique de VMA, mesures (dont le poids), programmes et réglages que tu saisis, et ton profil (prénom, date de naissance si tu la donnes, bilan). *Base légale : exécution du service.*
 
-## Où sont stockées les données
+**Données de santé (facultatives).** Si tu donnes ton accord santé dans le Profil : les réponses de santé de ton bilan, tes blessures, tes douleurs, tes tests de mobilité et ton pourcentage de masse grasse. Sans cet accord, l'app ne les enregistre pas. Retirer l'accord efface ces données sur ton téléphone et sur le serveur ; les exports que tu as déjà faits ne sont pas effacés. *Base légale : ton consentement explicite.*
 
-Les données d'entraînement sont d'abord enregistrées **sur ton téléphone**, et l'app fonctionne hors connexion. Une copie est **synchronisée** avec notre serveur, hébergé par [Supabase](https://supabase.com/privacy), pour sauvegarder tes données et les retrouver sur un autre appareil. Les échanges sont chiffrés (HTTPS) et chaque compte n'accède qu'à ses propres données.
+**Coach IA (facultatif).** Si tu actives ton coach, l'app envoie à un modèle d'intelligence artificielle ce qu'il faut pour générer ta semaine : ton activité, ta VMA, ton poids et ton profil de force ; en plus, seulement si tu les allumes, ton bilan (sans ton prénom, avec ton âge en années) et tes données de santé. Ton prénom, ta date de naissance et ton identifiant de compte ne sont jamais envoyés. La semaine générée est marquée comme telle ; elle ne remplace pas l'avis d'un professionnel de santé. *Base légale : ton consentement explicite, donné en activant le coach et chacune de ses options ; tu peux le retirer à tout moment en les éteignant.*
 
-## Pourquoi
+**Notifications.** Si tu les acceptes, un jeton de notification de ton téléphone, pour te prévenir d'une nouvelle semaine ou d'un nouveau programme. Les notifications ne contiennent aucune donnée de santé.
 
-Uniquement pour faire fonctionner l'app : t'identifier, sauvegarder et synchroniser tes entraînements. Les données ne sont ni vendues, ni partagées, ni utilisées à des fins publicitaires. Base légale : l'exécution du service que tu demandes en créant un compte.
+**Signalements.** Quand tu signales un problème ou une idée depuis l'app : ton titre et ton texte, et un contexte technique (version et build de l'app, plateforme et version du système, modèle du téléphone, langue). Ils sont recopiés, sans ton compte ni ton nom, dans l'outil de suivi privé du projet (GitHub), où un assistant d'IA (GitHub Copilot) aide à les trier. N'y écris pas de données personnelles ou de santé. *Base légale : notre intérêt légitime à corriger et améliorer l'app.*
 
-## Durée de conservation et suppression
+**Acceptation des conditions.** La version des conditions d'utilisation et de cette politique que tu as acceptée, la date, et ta déclaration d'avoir 18 ans ou plus. *Base légale : preuve de ton accord.*
 
-Les données sont conservées tant que ton compte existe. Tu peux **supprimer ton compte depuis l'app** : Réglages › Compte › Supprimer mon compte. Cette action efface définitivement ton compte et toutes tes données d’entraînement, sur le serveur et sur ce téléphone.
+**Données techniques de synchronisation.** Un identifiant d'appareil propre à l'app et la version de l'app.
 
-Tu peux aussi demander la suppression par e-mail à **madwaks.pro@gmail.com**.
+Nous ne collectons **pas** de localisation, de contacts, de données publicitaires ni de statistiques d'usage. L'app ne contient ni publicité, ni outil d'analyse, ni traceur tiers. Elle ne lit pas Apple Santé ni Google Health Connect. Les données ne sont ni vendues, ni utilisées à des fins publicitaires.
+
+## Où vont les données
+
+| Destinataire | Pour quoi | Où |
+| --- | --- | --- |
+| Ton téléphone | toutes tes données, l'app fonctionne hors connexion | ton appareil |
+| [Supabase](https://supabase.com/privacy) | serveur de synchronisation et de sauvegarde, exécution du coach | Union européenne |
+| [Anthropic](https://www.anthropic.com/legal/privacy) | modèle d'IA du coach, seulement si tu l'actives | États-Unis |
+| Apple, Google | connexion à ton compte | États-Unis |
+| GitHub (avec GitHub Copilot) | suivi des signalements, sans ton compte | États-Unis |
+| Expo, Apple, Google | acheminement des notifications | États-Unis |
+| OmniCoach | app de programme externe, seulement si tu la lies et partages tes données ; ce lien sera retiré | — |
+
+Les transferts vers les États-Unis sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types de la Commission européenne ou Data Privacy Framework, selon le prestataire). Les échanges sont chiffrés (HTTPS) et chaque compte n'accède qu'à ses propres données.
+
+## Durée de conservation
+
+Tes données sont conservées tant que ton compte existe. Supprimer ton compte efface définitivement, sur le serveur et sur ce téléphone, toutes tes données, y compris tes signalements et tes acceptations. Le suivi d'un signalement dans GitHub, qui ne porte ni ton compte ni ton nom, est gardé ; tu peux en demander la suppression par e-mail. Le fournisseur du modèle d'IA ne conserve les données envoyées par le coach que le temps strictement nécessaire à leur traitement et à sa sécurité, selon ses conditions.
 
 ## Tes droits
 
-Conformément au RGPD, tu peux demander l'accès à tes données, leur rectification, leur suppression ou leur portabilité, et t'opposer à leur traitement, en écrivant à **madwaks.pro@gmail.com**. Tu peux aussi saisir la CNIL (cnil.fr).
+Conformément au RGPD, tu peux accéder à tes données, les rectifier, les effacer, les récupérer (portabilité), t'opposer à leur traitement ou en demander la limitation, et retirer à tout moment un consentement donné, sans que cela remette en cause ce qui a été fait avant.
 
-## Enfants
+- **Dans l'app** : export JSON de tes données (écran Données), modification de tes saisies, retrait de l'accord santé (Profil), désactivation du coach (Réglages), suppression du compte (Réglages › Compte › Supprimer mon compte).
+- **Par e-mail** : **madwaks.pro@gmail.com**.
+- **Réclamation** : tu peux saisir la CNIL ([cnil.fr](https://www.cnil.fr)).
 
-L'app ne s'adresse pas aux enfants de moins de 15 ans.
+## Âge
 
-## Modifications
+L'app est réservée aux personnes de 18 ans ou plus.
 
-Toute modification de cette politique sera publiée sur cette page avec sa date de mise à jour.
+## Cette page
 
-## Contact
-
-**madwaks.pro@gmail.com**
+Cette page est hébergée par GitHub Pages, qui peut journaliser l'adresse IP des visiteurs. Toute modification de cette politique est publiée ici avec une nouvelle version ; l'app te demande de l'accepter avant de continuer.
 
 ---
 
 # Privacy policy
 
-Last updated: November 21, 2026
+Version 2026-12-20 · Last updated: December 20, 2026
 
-Fit Companion ("the app") is published by **Madwaks** ("we"). This page explains what data the app processes, why, and how to delete it.
+Fit Companion ("the app") is a training log for strength training and running, with an AI-generated training coach. It is not a medical device. This page explains what data the app processes, why, with whom, and how to exercise your rights.
 
-## Data we process
+## Data controller
 
-**Account data.** You sign in with Sign in with Apple or Google. We receive an account identifier and the email address provided by Apple or Google (with Sign in with Apple, this may be a private relay address). We never receive your password.
+Morgan Courivaud (Madwaks), private individual, publisher of the app. Contact: **madwaks.pro@gmail.com**.
 
-**Training data.** The workouts, exercises, sets, loads, reps, runs, MAS history, body measurements, programs and settings you enter.
+## Data we process and why
 
-**Technical sync data.** An app-specific device identifier, used to stop two devices from writing to the same account at the same time, and the app version.
+**Account.** You sign in with Sign in with Apple or Google. We receive an account identifier and the email address provided by Apple or Google (with Sign in with Apple, this may be a private relay address). We never receive your password. *Legal basis: performance of the service.*
 
-We do **not** collect location, contacts, advertising data or usage analytics. The app contains no ads, no analytics tools and no third-party trackers. The app does not read Apple Health or Google Health Connect data.
+**Training.** The workouts, exercises, sets, loads, reps, runs, MAS history, measurements (including weight), programs and settings you enter, and your profile (first name, date of birth if you give it, assessment). *Legal basis: performance of the service.*
 
-## Where data is stored
+**Health data (optional).** If you give your health consent in the Profile: the health answers of your assessment, your injuries, pains, mobility tests and body fat percentage. Without this consent, the app does not store them. Withdrawing consent erases this data on your phone and on the server; exports you already made are not erased. *Legal basis: your explicit consent.*
 
-Training data is first stored **on your phone**, and the app works offline. A copy is **synced** to our server, hosted by [Supabase](https://supabase.com/privacy), to back up your data and restore it on another device. Traffic is encrypted (HTTPS) and each account can only access its own data.
+**AI coach (optional).** If you turn on your coach, the app sends an artificial intelligence model what it needs to generate your week: your activity, MAS, weight and strength profile; and, only if you turn them on, your assessment (without your first name, with your age in years) and your health data. Your first name, date of birth and account identifier are never sent. The generated week is labelled as such; it does not replace the advice of a health professional. *Legal basis: your explicit consent, given by turning on the coach and each of its options; you can withdraw it at any time by turning them off.*
 
-## Why
+**Notifications.** If you allow them, a notification token for your phone, to tell you about a new week or program. Notifications contain no health data.
 
-Only to run the app: identify you, back up and sync your training. Data is never sold, shared or used for advertising. Legal basis: performance of the service you request by creating an account.
+**Reports.** When you report a problem or an idea from the app: your title and text, and technical context (app version and build, platform and OS version, phone model, language). They are copied, without your account or name, into the project's private issue tracker (GitHub), where an AI assistant (GitHub Copilot) helps sort them. Do not write personal or health data in them. *Legal basis: our legitimate interest in fixing and improving the app.*
 
-## Retention and deletion
+**Acceptance of the terms.** The version of the terms of service and of this policy you accepted, the date, and your statement that you are 18 or older. *Legal basis: proof of your agreement.*
 
-Data is kept for as long as your account exists. You can **delete your account in the app**: Settings › Account › Delete my account. This permanently erases your account and all your training data, on the server and on this phone.
+**Technical sync data.** An app-specific device identifier and the app version.
 
-You can also request deletion by email at **madwaks.pro@gmail.com**.
+We do **not** collect location, contacts, advertising data or usage analytics. The app contains no ads, no analytics tools and no third-party trackers. It does not read Apple Health or Google Health Connect. Data is never sold or used for advertising.
+
+## Where data goes
+
+| Recipient | Purpose | Where |
+| --- | --- | --- |
+| Your phone | all your data, the app works offline | your device |
+| [Supabase](https://supabase.com/privacy) | sync and backup server, running the coach | European Union |
+| [Anthropic](https://www.anthropic.com/legal/privacy) | the coach's AI model, only if you turn it on | United States |
+| Apple, Google | signing in to your account | United States |
+| GitHub (with GitHub Copilot) | tracking reports, without your account | United States |
+| Expo, Apple, Google | delivering notifications | United States |
+| OmniCoach | external program app, only if you link it and share your data; this link will be removed | — |
+
+Transfers to the United States rely on the safeguards provided by the GDPR (European Commission standard contractual clauses or the Data Privacy Framework, depending on the provider). Traffic is encrypted (HTTPS) and each account can only access its own data.
+
+## Retention
+
+Your data is kept for as long as your account exists. Deleting your account permanently erases all your data, on the server and on this phone, including your reports and acceptances. The GitHub issue tracking a report, which carries neither your account nor your name, is kept; you can ask for its deletion by email. The AI model provider keeps the data sent by the coach only as long as strictly needed to process it and for its security, under its terms.
 
 ## Your rights
 
-Under the GDPR, you can request access to, correction, deletion or portability of your data, and object to its processing, by writing to **madwaks.pro@gmail.com**. You can also lodge a complaint with your data protection authority.
+Under the GDPR, you can access, correct, erase or port your data, object to or restrict its processing, and withdraw any consent at any time, without affecting what was done before.
 
-## Children
+- **In the app**: JSON export of your data (Data screen), editing what you entered, withdrawing health consent (Profile), turning off the coach (Settings), deleting your account (Settings › Account › Delete my account).
+- **By email**: **madwaks.pro@gmail.com**.
+- **Complaint**: you can contact your data protection authority (in France, the CNIL).
 
-The app is not intended for children under 15.
+## Age
 
-## Changes
+The app is only for people aged 18 or older.
 
-Any change to this policy will be posted on this page with its update date.
+## This page
 
-## Contact
-
-**madwaks.pro@gmail.com**
+This page is hosted by GitHub Pages, which may log visitors' IP addresses. Any change to this policy is published here with a new version; the app asks you to accept it before you continue.
