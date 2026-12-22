@@ -6,7 +6,7 @@ title: Politique de confidentialité / Privacy policy
 
 [Français](#politique-de-confidentialité) · [English](#privacy-policy)
 
-Version 2026-12-20 · Dernière mise à jour : 20 décembre 2026
+Version 2026-12-22 · Dernière mise à jour : 22 décembre 2026
 
 Fit Companion (« l'app ») est un carnet d'entraînement pour la musculation et la course à pied, avec un coach d'entraînement généré par intelligence artificielle. Ce n'est pas un dispositif médical. Cette page explique quelles données l'app traite, pourquoi, avec qui, et comment exercer tes droits.
 
@@ -18,15 +18,21 @@ Morgan Courivaud (Madwaks), personne physique, éditeur de l'app. Contact : **ma
 
 **Compte.** La connexion se fait par Sign in with Apple ou Google. Nous recevons un identifiant de compte et l'adresse e-mail fournie par Apple ou Google (avec Sign in with Apple, il peut s'agir d'une adresse relais masquée). Nous ne recevons jamais ton mot de passe. *Base légale : exécution du service.*
 
-**Entraînement.** Les séances, exercices, séries, charges, répétitions, sorties de course, historique de VMA, mesures (dont le poids), programmes et réglages que tu saisis, et ton profil (prénom, date de naissance si tu la donnes, bilan). *Base légale : exécution du service.*
+**Entraînement.** Les séances, exercices, séries, charges, répétitions, sorties de course, historique de VMA, mesures (dont le poids), programmes et réglages que tu saisis, tes notes, le mot de tes bilans de semaine, la raison d'une séance sautée ou d'un objectif abandonné, et ton profil (prénom, date de naissance si tu la donnes, bilan, objectifs). *Base légale : exécution du service.*
 
-**Données de santé (facultatives).** Si tu donnes ton accord santé dans le Profil : les réponses de santé de ton bilan, tes blessures, tes douleurs, tes tests de mobilité et ton pourcentage de masse grasse. Sans cet accord, l'app ne les enregistre pas. Retirer l'accord efface ces données sur ton téléphone et sur le serveur ; les exports que tu as déjà faits ne sont pas effacés. *Base légale : ton consentement explicite.*
+**Données de santé (facultatives).** Si tu donnes ton accord santé dans le Profil : les réponses de santé de ton bilan, tes blessures, tes douleurs, tes tests de mobilité, ton pourcentage de masse grasse, la fatigue, le sommeil, le stress et la maladie de tes bilans de semaine, et une raison de santé (douleur, blessure ou maladie) donnée pour une séance sautée ou un objectif abandonné. Sans cet accord, l'app ne les enregistre pas. Retirer l'accord efface ces données de ton carnet, sur ton téléphone et sur le serveur. Deux copies ne sont pas effacées : les exports que tu as déjà faits, et le journal des semaines déjà générées par ton coach (voir « Durée de conservation »). *Base légale : ton consentement explicite.*
 
-**Coach IA (facultatif).** Si tu actives ton coach, l'app envoie à un modèle d'intelligence artificielle ce qu'il faut pour générer ta semaine : ton activité, ta VMA, ton poids et ton profil de force ; en plus, seulement si tu les allumes, ton bilan (sans ton prénom, avec ton âge en années) et tes données de santé. Ton prénom, ta date de naissance et ton identifiant de compte ne sont jamais envoyés. La semaine générée est marquée comme telle ; elle ne remplace pas l'avis d'un professionnel de santé. *Base légale : ton consentement explicite, donné en activant le coach et chacune de ses options ; tu peux le retirer à tout moment en les éteignant.*
+**Coach IA (facultatif).** Si tu actives ton coach, notre serveur envoie au modèle d'intelligence artificielle d'**Anthropic**, hébergé aux États-Unis, ce qu'il faut pour générer ta semaine :
 
-**Notifications.** Si tu les acceptes, un jeton de notification de ton téléphone, pour te prévenir d'une nouvelle semaine ou d'un nouveau programme. Les notifications ne contiennent aucune donnée de santé.
+- toujours : ton activité (séances et sorties, avec tes notes et la raison d'une séance sautée), ta VMA, ton poids, ton profil de force et le mot de tes bilans de semaine récents ;
+- si tu allumes « Envoyer mon bilan » : ton bilan, ton âge en années, ton objectif en cours et le dernier objectif clos, avec la raison et la note de son abandon ;
+- si tu allumes « Envoyer mes données de santé », nécessaire pour générer une semaine : tes réponses de santé, tes blessures, tes douleurs récentes, ton dernier test de mobilité, la fatigue, le sommeil, le stress et la maladie de tes bilans de semaine récents, et une raison de santé donnée pour l'abandon d'un objectif.
 
-**Signalements.** Quand tu signales un problème ou une idée depuis l'app : ton titre et ton texte, et un contexte technique (version et build de l'app, plateforme et version du système, modèle du téléphone, langue). Ils sont recopiés, sans ton compte ni ton nom, dans l'outil de suivi privé du projet (GitHub), où un assistant d'IA (GitHub Copilot) aide à les trier. N'y écris pas de données personnelles ou de santé. *Base légale : notre intérêt légitime à corriger et améliorer l'app.*
+Ton prénom, ta date de naissance, ton identifiant de compte, tes réponses sur l'alimentation, ton pourcentage de masse grasse et tes mensurations ne sont jamais envoyés en tant que tels ; ce que tu écris toi-même dans une note part tel quel. La semaine générée est marquée comme telle ; elle ne remplace pas l'avis d'un professionnel de santé. *Base légale : ton consentement explicite, donné en activant le coach et chacune de ses options ; tu peux le retirer à tout moment en les éteignant.*
+
+**Notifications.** Si tu les acceptes, un jeton de notification de ton téléphone, pour te prévenir que la semaine de ton coach est prête. Les rappels de séance et de bilan de semaine sont programmés sur ton téléphone, sans passer par notre serveur. Les notifications ne contiennent aucune donnée de santé.
+
+**Signalements.** Quand tu signales un problème ou une idée depuis l'app : ton titre et ton texte, les captures d'écran que tu choisis de joindre (trois au plus), et un contexte technique (version et build de l'app, plateforme et version du système, modèle du téléphone, langue). Ils sont recopiés, sans ton compte ni ton nom, dans l'outil de suivi privé du projet (GitHub), où un assistant d'IA (GitHub Copilot) aide à les trier. L'app ne lit que les images que tu choisis ou que tu colles. N'y mets pas de données personnelles ou de santé, ni dans le texte ni sur les captures. *Base légale : notre intérêt légitime à corriger et améliorer l'app.*
 
 **Acceptation des conditions.** La version des conditions d'utilisation et de cette politique que tu as acceptée, la date, et ta déclaration d'avoir 18 ans ou plus. *Base légale : preuve de ton accord.*
 
@@ -44,13 +50,16 @@ Nous ne collectons **pas** de localisation, de contacts, de données publicitair
 | Apple, Google | connexion à ton compte | États-Unis |
 | GitHub (avec GitHub Copilot) | suivi des signalements, sans ton compte | États-Unis |
 | Expo, Apple, Google | acheminement des notifications | États-Unis |
-| OmniCoach | app de programme externe, seulement si tu la lies et partages tes données ; ce lien sera retiré | — |
 
 Les transferts vers les États-Unis sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types de la Commission européenne ou Data Privacy Framework, selon le prestataire). Les échanges sont chiffrés (HTTPS) et chaque compte n'accède qu'à ses propres données.
 
 ## Durée de conservation
 
-Tes données sont conservées tant que ton compte existe. Supprimer ton compte efface définitivement, sur le serveur et sur ce téléphone, toutes tes données, y compris tes signalements et tes acceptations. Le suivi d'un signalement dans GitHub, qui ne porte ni ton compte ni ton nom, est gardé ; tu peux en demander la suppression par e-mail. Le fournisseur du modèle d'IA ne conserve les données envoyées par le coach que le temps strictement nécessaire à leur traitement et à sa sécurité, selon ses conditions.
+Tes données sont conservées tant que ton compte existe. Supprimer ton compte efface définitivement, sur le serveur et sur ce téléphone, toutes tes données, y compris tes signalements et tes acceptations. Le suivi d'un signalement dans GitHub, captures comprises, qui ne porte ni ton compte ni ton nom, est gardé ; tu peux en demander la suppression par e-mail.
+
+Pour chaque semaine générée par ton coach, notre serveur garde un journal : les données envoyées au modèle, données de santé comprises, et sa réponse. Éteindre ton coach ou retirer ton accord santé arrête tout nouvel envoi mais n'efface pas ce journal ; il est effacé avec ton compte, ou plus tôt si tu le demandes par e-mail.
+
+Anthropic, fournisseur du modèle d'IA, ne conserve les données envoyées par le coach que le temps strictement nécessaire à leur traitement et à sa sécurité, selon ses conditions.
 
 ## Tes droits
 
@@ -72,7 +81,7 @@ Cette page est hébergée par GitHub Pages, qui peut journaliser l'adresse IP de
 
 # Privacy policy
 
-Version 2026-12-20 · Last updated: December 20, 2026
+Version 2026-12-22 · Last updated: December 22, 2026
 
 Fit Companion ("the app") is a training log for strength training and running, with an AI-generated training coach. It is not a medical device. This page explains what data the app processes, why, with whom, and how to exercise your rights.
 
@@ -84,15 +93,21 @@ Morgan Courivaud (Madwaks), private individual, publisher of the app. Contact: *
 
 **Account.** You sign in with Sign in with Apple or Google. We receive an account identifier and the email address provided by Apple or Google (with Sign in with Apple, this may be a private relay address). We never receive your password. *Legal basis: performance of the service.*
 
-**Training.** The workouts, exercises, sets, loads, reps, runs, MAS history, measurements (including weight), programs and settings you enter, and your profile (first name, date of birth if you give it, assessment). *Legal basis: performance of the service.*
+**Training.** The workouts, exercises, sets, loads, reps, runs, MAS history, measurements (including weight), programs and settings you enter, your notes, the word on your week reviews, the reason for a skipped session or an abandoned goal, and your profile (first name, date of birth if you give it, assessment, goals). *Legal basis: performance of the service.*
 
-**Health data (optional).** If you give your health consent in the Profile: the health answers of your assessment, your injuries, pains, mobility tests and body fat percentage. Without this consent, the app does not store them. Withdrawing consent erases this data on your phone and on the server; exports you already made are not erased. *Legal basis: your explicit consent.*
+**Health data (optional).** If you give your health consent in the Profile: the health answers of your assessment, your injuries, pains, mobility tests, body fat percentage, the fatigue, sleep, stress and illness of your week reviews, and a health reason (pain, injury or illness) given for a skipped session or an abandoned goal. Without this consent, the app does not store them. Withdrawing consent erases this data from your log, on your phone and on the server. Two copies are not erased: exports you already made, and the record of the weeks your coach already generated (see “Retention”). *Legal basis: your explicit consent.*
 
-**AI coach (optional).** If you turn on your coach, the app sends an artificial intelligence model what it needs to generate your week: your activity, MAS, weight and strength profile; and, only if you turn them on, your assessment (without your first name, with your age in years) and your health data. Your first name, date of birth and account identifier are never sent. The generated week is labelled as such; it does not replace the advice of a health professional. *Legal basis: your explicit consent, given by turning on the coach and each of its options; you can withdraw it at any time by turning them off.*
+**AI coach (optional).** If you turn on your coach, our server sends **Anthropic**'s artificial intelligence model, hosted in the United States, what it needs to generate your week:
 
-**Notifications.** If you allow them, a notification token for your phone, to tell you about a new week or program. Notifications contain no health data.
+- always: your activity (workouts and runs, with your notes and the reason for a skipped session), your MAS, your weight, your strength profile and the word on your recent week reviews;
+- if you turn on “Send my assessment”: your assessment, your age in years, your current goal and your last closed goal, with the reason and note of its abandonment;
+- if you turn on “Send my health data”, needed to generate a week: your health answers, your injuries, your recent pains, your last mobility test, the fatigue, sleep, stress and illness of your recent week reviews, and a health reason given for abandoning a goal.
 
-**Reports.** When you report a problem or an idea from the app: your title and text, and technical context (app version and build, platform and OS version, phone model, language). They are copied, without your account or name, into the project's private issue tracker (GitHub), where an AI assistant (GitHub Copilot) helps sort them. Do not write personal or health data in them. *Legal basis: our legitimate interest in fixing and improving the app.*
+Your first name, date of birth, account identifier, answers about food, body fat percentage and girths are never sent as such; what you write yourself in a note is sent as is. The generated week is labelled as such; it does not replace the advice of a health professional. *Legal basis: your explicit consent, given by turning on the coach and each of its options; you can withdraw it at any time by turning them off.*
+
+**Notifications.** If you allow them, a notification token for your phone, to tell you that your coach's week is ready. Workout and week review reminders are scheduled on your phone, without going through our server. Notifications contain no health data.
+
+**Reports.** When you report a problem or an idea from the app: your title and text, the screenshots you choose to attach (up to three), and technical context (app version and build, platform and OS version, phone model, language). They are copied, without your account or name, into the project's private issue tracker (GitHub), where an AI assistant (GitHub Copilot) helps sort them. The app only reads the images you pick or paste. Do not include personal or health data, in the text or in the screenshots. *Legal basis: our legitimate interest in fixing and improving the app.*
 
 **Acceptance of the terms.** The version of the terms of service and of this policy you accepted, the date, and your statement that you are 18 or older. *Legal basis: proof of your agreement.*
 
@@ -110,13 +125,16 @@ We do **not** collect location, contacts, advertising data or usage analytics. T
 | Apple, Google | signing in to your account | United States |
 | GitHub (with GitHub Copilot) | tracking reports, without your account | United States |
 | Expo, Apple, Google | delivering notifications | United States |
-| OmniCoach | external program app, only if you link it and share your data; this link will be removed | — |
 
 Transfers to the United States rely on the safeguards provided by the GDPR (European Commission standard contractual clauses or the Data Privacy Framework, depending on the provider). Traffic is encrypted (HTTPS) and each account can only access its own data.
 
 ## Retention
 
-Your data is kept for as long as your account exists. Deleting your account permanently erases all your data, on the server and on this phone, including your reports and acceptances. The GitHub issue tracking a report, which carries neither your account nor your name, is kept; you can ask for its deletion by email. The AI model provider keeps the data sent by the coach only as long as strictly needed to process it and for its security, under its terms.
+Your data is kept for as long as your account exists. Deleting your account permanently erases all your data, on the server and on this phone, including your reports and acceptances. The GitHub issue tracking a report, screenshots included, which carries neither your account nor your name, is kept; you can ask for its deletion by email.
+
+For each week your coach generates, our server keeps a record: the data sent to the model, health data included, and its answer. Turning off your coach or withdrawing your health consent stops any new sending but does not erase this record; it is erased with your account, or earlier if you ask by email.
+
+Anthropic, the AI model provider, keeps the data sent by the coach only as long as strictly needed to process it and for its security, under its terms.
 
 ## Your rights
 
