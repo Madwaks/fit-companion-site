@@ -6,7 +6,7 @@ title: Politique de confidentialité / Privacy policy
 
 [Français](#politique-de-confidentialité) · [English](#privacy-policy)
 
-Version 2026-12-22 · Dernière mise à jour : 22 décembre 2026
+Version 2026-12-23 · Dernière mise à jour : 23 décembre 2026
 
 Fit Companion (« l'app ») est un carnet d'entraînement pour la musculation et la course à pied, avec un coach d'entraînement généré par intelligence artificielle. Ce n'est pas un dispositif médical. Cette page explique quelles données l'app traite, pourquoi, avec qui, et comment exercer tes droits.
 
@@ -20,7 +20,7 @@ Morgan Courivaud (Madwaks), personne physique, éditeur de l'app. Contact : **ma
 
 **Entraînement.** Les séances, exercices, séries, charges, répétitions, sorties de course, historique de VMA, mesures (dont le poids), programmes et réglages que tu saisis, tes notes, le mot de tes bilans de semaine, la raison d'une séance sautée ou d'un objectif abandonné, et ton profil (prénom, date de naissance si tu la donnes, bilan, objectifs). *Base légale : exécution du service.*
 
-**Données de santé (facultatives).** Si tu donnes ton accord santé dans le Profil : les réponses de santé de ton bilan, tes blessures, tes douleurs, tes tests de mobilité, ton pourcentage de masse grasse, la fatigue, le sommeil, le stress et la maladie de tes bilans de semaine, et une raison de santé (douleur, blessure ou maladie) donnée pour une séance sautée ou un objectif abandonné. Sans cet accord, l'app ne les enregistre pas. Retirer l'accord efface ces données de ton carnet, sur ton téléphone et sur le serveur. Deux copies ne sont pas effacées : les exports que tu as déjà faits, et le journal des semaines déjà générées par ton coach (voir « Durée de conservation »). *Base légale : ton consentement explicite.*
+**Données de santé (facultatives).** Si tu donnes ton accord santé dans le Profil : les réponses de santé de ton bilan, tes blessures, tes douleurs, tes tests de mobilité, ton pourcentage de masse grasse, la fatigue, le sommeil, le stress et la maladie de tes bilans de semaine, et une raison de santé (douleur, blessure ou maladie) donnée pour une séance sautée ou un objectif abandonné. Sans cet accord, l'app ne les enregistre pas. Retirer l'accord efface ces données de ton carnet, sur ton téléphone et sur le serveur, ainsi que ce que ton coach avait reçu et écrit sur notre serveur (voir « Durée de conservation »). Ne sont pas effacés : les exports que tu as déjà faits, et les semaines de ton coach déjà ajoutées à ton programme, avec leurs notes. *Base légale : ton consentement explicite.*
 
 **Coach IA (facultatif).** Si tu actives ton coach, notre serveur envoie au modèle d'intelligence artificielle d'**Anthropic**, hébergé aux États-Unis, ce qu'il faut pour générer ta semaine :
 
@@ -57,7 +57,7 @@ Les transferts vers les États-Unis sont encadrés par les garanties prévues pa
 
 Tes données sont conservées tant que ton compte existe. Supprimer ton compte efface définitivement, sur le serveur et sur ce téléphone, toutes tes données, y compris tes signalements et tes acceptations. Le suivi d'un signalement dans GitHub, captures comprises, qui ne porte ni ton compte ni ton nom, est gardé ; tu peux en demander la suppression par e-mail.
 
-Pour chaque semaine générée par ton coach, notre serveur garde un journal : les données envoyées au modèle, données de santé comprises, et sa réponse. Éteindre ton coach ou retirer ton accord santé arrête tout nouvel envoi mais n'efface pas ce journal ; il est effacé avec ton compte, ou plus tôt si tu le demandes par e-mail.
+Pour chaque semaine générée par ton coach, notre serveur garde un journal : les données envoyées au modèle, données de santé comprises, et sa réponse. Ces contenus sont gardés 12 mois au plus, sauf le dernier résumé de tes données (objectif, jours et lieux d'entraînement, durée visée, matériel, date de ton bilan et état de tes blessures), qui sert à voir ce qui a changé d'une semaine à l'autre. Retirer ton accord santé dans le Profil arrête tout nouvel envoi et efface ces contenus sans attendre ; de ce résumé, seules tes blessures sont effacées. Éteindre seulement ton coach arrête tout nouvel envoi mais n'efface pas ce journal. Dans tous les cas, nous gardons la date, le résultat, le coût et l'usage technique de chaque génération. Tout est effacé avec ton compte, ou plus tôt si tu le demandes par e-mail.
 
 Anthropic, fournisseur du modèle d'IA, ne conserve les données envoyées par le coach que le temps strictement nécessaire à leur traitement et à sa sécurité, selon ses conditions.
 
@@ -81,7 +81,7 @@ Cette page est hébergée par GitHub Pages, qui peut journaliser l'adresse IP de
 
 # Privacy policy
 
-Version 2026-12-22 · Last updated: December 22, 2026
+Version 2026-12-23 · Last updated: December 23, 2026
 
 Fit Companion ("the app") is a training log for strength training and running, with an AI-generated training coach. It is not a medical device. This page explains what data the app processes, why, with whom, and how to exercise your rights.
 
@@ -95,7 +95,7 @@ Morgan Courivaud (Madwaks), private individual, publisher of the app. Contact: *
 
 **Training.** The workouts, exercises, sets, loads, reps, runs, MAS history, measurements (including weight), programs and settings you enter, your notes, the word on your week reviews, the reason for a skipped session or an abandoned goal, and your profile (first name, date of birth if you give it, assessment, goals). *Legal basis: performance of the service.*
 
-**Health data (optional).** If you give your health consent in the Profile: the health answers of your assessment, your injuries, pains, mobility tests, body fat percentage, the fatigue, sleep, stress and illness of your week reviews, and a health reason (pain, injury or illness) given for a skipped session or an abandoned goal. Without this consent, the app does not store them. Withdrawing consent erases this data from your log, on your phone and on the server. Two copies are not erased: exports you already made, and the record of the weeks your coach already generated (see “Retention”). *Legal basis: your explicit consent.*
+**Health data (optional).** If you give your health consent in the Profile: the health answers of your assessment, your injuries, pains, mobility tests, body fat percentage, the fatigue, sleep, stress and illness of your week reviews, and a health reason (pain, injury or illness) given for a skipped session or an abandoned goal. Without this consent, the app does not store them. Withdrawing consent erases this data from your log, on your phone and on the server, along with what your coach had received and written on our server (see “Retention”). Not erased: exports you already made, and your coach's weeks already added to your program, with their notes. *Legal basis: your explicit consent.*
 
 **AI coach (optional).** If you turn on your coach, our server sends **Anthropic**'s artificial intelligence model, hosted in the United States, what it needs to generate your week:
 
@@ -132,7 +132,7 @@ Transfers to the United States rely on the safeguards provided by the GDPR (Euro
 
 Your data is kept for as long as your account exists. Deleting your account permanently erases all your data, on the server and on this phone, including your reports and acceptances. The GitHub issue tracking a report, screenshots included, which carries neither your account nor your name, is kept; you can ask for its deletion by email.
 
-For each week your coach generates, our server keeps a record: the data sent to the model, health data included, and its answer. Turning off your coach or withdrawing your health consent stops any new sending but does not erase this record; it is erased with your account, or earlier if you ask by email.
+For each week your coach generates, our server keeps a record: the data sent to the model, health data included, and its answer. This content is kept for 12 months at most, except the latest summary of your data (goal, training days and places, target duration, equipment, date of your assessment and status of your injuries), used to see what changed from one week to the next. Withdrawing your health consent in the Profile stops any new sending and erases this content without delay; from that summary, only your injuries are erased. Only turning off your coach stops any new sending but does not erase this record. In all cases, we keep the date, outcome, cost and technical usage of each generation. Everything is erased with your account, or earlier if you ask by email.
 
 Anthropic, the AI model provider, keeps the data sent by the coach only as long as strictly needed to process it and for its security, under its terms.
 
